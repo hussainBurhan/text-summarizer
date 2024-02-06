@@ -2,6 +2,8 @@
 import streamlit as st
 from transformers import pipeline
 
+import utils.transport
+import utils.session
 summarizer = pipeline("summarization", model="hussainBurhan/my_article_model2")
 
 def main():
